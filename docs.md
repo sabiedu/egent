@@ -1,4 +1,4 @@
-# CodeAvatar AWS AgentCore Implementation Guide (Corrected)
+# Egent ( Educational Agentic Tutor)
 
 ## Project Overview
 Building an AI-powered coding tutor using AWS Bedrock AgentCore with Strands Agents framework that creates personalized, interactive coding lessons with realistic talking avatars.
